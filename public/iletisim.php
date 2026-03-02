@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="tr">
     <head>
         <meta charset="UTF-8">
@@ -80,7 +80,7 @@
                             </ul>
                         </li>
                         <li class="nav-item">
-                            <a href="arac.html" class="nav-link dropdown-toggle" id="vehicleLink">Araçlar</a>
+                            <a href="arac-taluy.html" class="nav-link dropdown-toggle" id="vehicleLink">Araçlar</a>
                             <ul class="dropdown-menu">
                                 <li><a class="dropdown-item" href="arac-taluy-mini.html">Taluy Mini</a></li>
 <li><a class="dropdown-item" href="arac-taluy.html">Taluy</a></li>
