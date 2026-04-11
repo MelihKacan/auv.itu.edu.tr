@@ -139,5 +139,15 @@
         "image": "images/blog/auv_sosyal1.jpeg",
         "content": "<p>As the ITU AUV Team, we don't just deal with technical work; we also dedicate quite a bit of time to social events to keep communication and motivation high within the team. Throughout the year, we held many events with all our sub-teams.</p><p>Bonding as a team is actually one of the biggest reasons behind our success in technical work. As our members get to know each other better and work in a comfortable environment, efficiency in projects naturally increases. That's why we organized a bunch of social activities during the year: We arranged social organizations like games specially designed for the team, sports events, and picnics. Thanks to these activities, our internal communication has strengthened, and we have further solidified our team spirit. We also had a professional photo shoot for our team's website and works.</p><p>These organizations, which strengthen team harmony, will continue to contribute to the work we will do throughout the season.</p>",
         "slug": "auv-social-team-spirit"
-    }
+    },
+    {
+        "id": 15,
+        "title": "Underwater Teams Breakfast Meetup v2.0: Bonds Built Above the Surface",
+        "author": "Yağmur Yasmin Emri",
+        "date": "2026-04-03",
+        "sub_team": "Business Operations",
+        "image": "images/blog/takim-meet-2.jpeg",
+        "content": "<p>On February 7, 2026, as the ITU AUV Team, we held our second breakfast meetup on campus, welcoming high school and university underwater teams from all across Turkey.</p><p>Sitting around the same table with teams from different cities was valuable for far more than introductions. It gave us a chance to share competition experiences, laugh together about the challenges we have faced, and learn from one another. In doing so, we did more than just have a conversation; we helped strengthen the foundations of an underwater ecosystem that is growing together.</p><p>Seeing this gathering take place for the second time after starting it last year made it clear that it is beginning to turn into a tradition. In short, we enjoyed breakfast and did plenty of \"debugging\" along the way.</p><p>A huge thank you to everyone who joined, contributed, and helped create such a warm atmosphere. See you at the next meetup! 🌊</p>",
+        "slug": "underwater-teams-meeting-2"
+    }   
 ]
